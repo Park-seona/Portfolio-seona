@@ -399,13 +399,39 @@ ul.nav {
   gap: 20px;
 }
 
-.btn-group button {
+.btn-group button:first-of-type {
   width: auto;
   padding: 12px 30px;
-  background-color: #fff;
+  background-color: #f7f7ff;
+  color: #302870;
   border-radius: 14px;
   white-space: nowrap;
 }
+
+.btn-group button:nth-of-type(2) {
+  width: auto;
+  padding: 12px 30px;
+  background-color: #302870;
+  color: #fff;
+  border-radius: 14px;
+  white-space: nowrap;
+}
+
+/* 5번 카드 버튼 */
+.education-btn {
+  position: absolute;
+  left: 50%;
+  bottom: 12%;
+  transform: translateX(-50%);
+  width: auto;
+  white-space: nowrap;
+  padding: 12px 80px;
+  border-radius: 14px;
+  flex: 1;
+  background-color: #302870;
+  color: #f7f7ff;
+}
+
 
 .btn-group .view-btn {
   padding: 12px 116px;
