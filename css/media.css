@@ -127,23 +127,51 @@
 
     .plus-btn {
       position: absolute;
-      right: 24%;
+      right: 15%;
       top: 50%;
       transform: translate(50%, -50%);
     }
 
+    .title-wrap {
+      position: absolute;
+      left: 24px;
+      bottom: 40px;
+      color: #fff;
+      z-index: 100;
+    }
+
     .card-text-02 {
       position: absolute;
-      left: 19%;
-      bottom: 26%;
+      left: 7%;
+      bottom: 28%;
+      gap: 0.2rem;
+    }
+
+    .card-text-02 .desc {
+      font-size: calc(var(--default-FZ)*1.1);
+    }
+
+    .card-text-02 .contribution {
+      font-size: calc(var(--default-FZ)*0.875);
     }
 
 
-    .btn-group button {
-      width: auto;
-      padding: 10px 38px;
-      border-radius: 12px;
-      font-size: var(--default-FZ);
+    .btn-group {
+      position: absolute;
+      left: 50%;
+      bottom: 14%;
+      transform: translateX(-50%);
+      padding: 4px 6px;
+      font-size: 14px;
+    }
+
+    .edu-data-btn {
+      position: absolute;
+      left: 50%;
+      bottom: 14%;
+      padding: 12px 66px;
+      transform: translateX(-50%);
+      font-size: 14px;
     }
 }
 
